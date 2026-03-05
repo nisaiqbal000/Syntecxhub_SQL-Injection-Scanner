@@ -1,0 +1,5 @@
+2026-03-06 03:45:45,594 - INFO - ============================================================
+2026-03-06 03:45:45,595 - INFO - Starting SQL injection scan on: http://localhost/dvwa
+2026-03-06 03:45:50,214 - ERROR - Error fetching forms from http://localhost/dvwa: HTTPConnectionPool(host='localhost', port=80): Max retries exceeded with url: /dvwa (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002151C1F3770>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2026-03-06 03:45:50,215 - INFO - Detected 0 forms on http://localhost/dvwa
+2026-03-06 03:45:50,216 - WARNING - No forms found to test

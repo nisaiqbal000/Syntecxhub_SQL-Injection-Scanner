@@ -1,0 +1,4 @@
+2026-03-06 03:49:51,523 - INFO - ============================================================
+2026-03-06 03:49:51,524 - INFO - Starting SQL injection scan on: http://www.yahoo.com
+2026-03-06 03:49:55,422 - INFO - Detected 2 forms on http://www.yahoo.com
+2026-03-06 03:49:55,423 - INFO - Testing form 1/2 - Method: get, Action: https://search.yahoo.com/search
